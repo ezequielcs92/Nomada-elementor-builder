@@ -1,0 +1,30 @@
+# Node
+node_modules/
+.next/
+
+# Build outputs
+dist/
+build/
+.turbo/
+
+# Lock files
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Environment
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated files
+.next
+next-env.d.ts
+
+# Public assets
+public/
